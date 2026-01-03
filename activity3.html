@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login form</title>
+</head>
+<body>
+    <script src="script3.js"></script>
+    <h2>Real time validation using js</h2>
+<hr>
+<form id="loginform" onsubmit="validate(event)">
+<fieldset>
+<div id="container">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+</div>
+<div id="container">
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" minlength="8">
+</div>
+<button type="submit">Login</button>
+</fieldset>
+</form>
+<div id="message"></div>
+</body>
+</html>
